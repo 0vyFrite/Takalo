@@ -1,0 +1,59 @@
+Generale
+    [ok] Implementation du template bootstrap dans Flight MVC (Rohan)
+    [ok] creation de header.php et sidebar.php
+
+Page de connexion login.php: (Rohan)
+    Base
+        [ok] user
+    Fonction
+        [ok] showLoginForm
+        [ok] startSession
+        [ok] authenticate
+        [ok] isLoggedIn
+        [ok] getCurrentUser
+        [ok] requireAuth
+        [ok] login
+        [ok] logout
+    Design
+        [ok] copier le design des autres sites + un peu de css
+    integration
+        model
+            [ok] creation de AuthModel
+        controller
+            [ok] creation de AuthController
+        view
+            [ok] creer login.php
+            [ok] creation d'un formulaire avec email et mot de passe comme input
+        routage
+            [ok] / pour aller vers le formulaire
+            [ok] /login pour envoyer les datas venant du formulaire vers AuthController
+            [ok] /logout pour se deconnecter
+
+Page d'accueil index.php: (Rohan)
+    Base
+    Fonction
+        [ok] homePage
+    Design
+    Integration
+        model
+        controller
+            [ok] creation de HomeController
+            [ok] redirection vers index.php using homePage avec session
+        view
+            [ok] reconvertit en php
+        routage
+            [ok] /home pour aller vers l'accueil
+
+Page de messagerie messages.php:
+    Base
+        [ok] conversation
+        [ok] conversationUser
+        [ok] message
+        [ok] messageHistory
+    Fonction
+    Design
+    Integration
+        model
+        controller
+        view
+        routage
